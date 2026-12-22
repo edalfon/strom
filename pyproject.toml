@@ -23,7 +23,6 @@ dependencies = [
     "epyfun>=0.3.8",
     "plotnine>=0.13.6",
     "datashader>=0.16.3",
-    "unifiedbooster>=0.6.0",
     "typing-extensions>=4.12.2",
     "stepit>=0.3.1",
     "duckdb>=1.4.2",
